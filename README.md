@@ -20,6 +20,9 @@
 <a href="https://leetcode.com/u/venkatamarasiva/">
   <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=000000" alt="LeetCode"/>
 </a>
+<a href="https://www.hackerrank.com/profile/sivagnaneswar">
+  <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=000000" alt="HackerRank"/>
+</a>
 <a href="https://medium.com/@sivagnaneswar48">
   <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
 </a>
@@ -104,12 +107,15 @@ I build production systems end-to-end across **Agentic AI / RAG**, **Full-Stack 
     <td valign="top" width="50%">
       <b>Certifications</b>
       <ul>
-        <li><b>Salesforce Certified Agentforce Specialist</b></li>
-        <li><b>HackerRank Certified Software Engineer</b></li>
+        <li><b>Salesforce Certified Agentforce Specialist</b> — <a href="https://www.salesforce.com/trailblazer/sivagnaneswar">Trailblazer</a></li>
+        <li><b>HackerRank Software Engineer</b> — <a href="https://www.hackerrank.com/certificates/c433f2ff364d">Verify</a></li>
+        <li><b>HackerRank Software Engineer Intern</b> — <a href="https://www.hackerrank.com/certificates/b29464119422">Verify</a></li>
         <li><b>HackerRank SQL (Intermediate)</b></li>
-        <li><b>NPTEL:</b> Advanced R Programming <i>(Elite)</i></li>
-        <li><b>NPTEL:</b> Social Networks <i>(Elite)</i></li>
+        <li><b>Master System Design and Design Pattern</b> (Udemy) — <a href="https://www.udemy.com/certificate/UC-6f47fde3-c55d-4f4e-8aa0-b761e95cc13b/">Verify</a></li>
+        <li><b>Postman API Fundamentals Student Expert</b></li>
+        <li><b>NPTEL:</b> Advanced R Programming <i>(Elite)</i> · Social Networks <i>(Elite)</i></li>
         <li><b>Goethe-Institut:</b> German A1 Certificate</li>
+        <li><sub>Also: Graphs Camp (AlgoUniversity) · Product Discovery & Business Analysis (Udemy)</sub></li>
       </ul>
       <b>Education</b>
       <ul>
