@@ -151,7 +151,7 @@ I build reliable, shipped systems end-to-end — from real-time event platforms 
 ### Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
-- [SHOULD WE LEARN SQL IN 2026? (Day 1 of Learning SQL Series)](https://medium.com/@sivagnaneswar48/day-1-of-learning-sql-series-560a541fb1c6)
+- [SHOULD WE LEARN SQL IN 2026?](https://medium.com/@sivagnaneswar48/day-1-of-learning-sql-series-560a541fb1c6?source=rss-af77b6aee3a0------2)
 <!-- BLOG-POST-LIST:END -->
 
 ---
