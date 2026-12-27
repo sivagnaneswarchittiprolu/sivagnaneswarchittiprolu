@@ -144,6 +144,11 @@ I build reliable, shipped systems end-to-end — from real-time event platforms 
 </p>
 
 <!-- SNAKE:START -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sivagnaneswarchittiprolu/sivagnaneswarchittiprolu/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sivagnaneswarchittiprolu/sivagnaneswarchittiprolu/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/sivagnaneswarchittiprolu/sivagnaneswarchittiprolu/output/github-contribution-grid-snake.svg" />
+</picture>
 <!-- SNAKE:END -->
 
 ---
