@@ -5,7 +5,7 @@
 
 <!-- Typing Subtitle -->
 <a href="https://github.com/sivagnaneswarchittiprolu">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Amazon+ML+Summer+School+'25+%7C+Salesforce+Agentforce+Certified;Shipping+multi-agent+AI+pipelines+with+LangGraph+%26+RAG;Building+production+web+apps+on+AWS+%26+Docker;Secretary+%40+ISTE+VITB+%26+AIverse+Club+%7C+399+LeetCode" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Amazon+ML+Summer+School+'25+%7C+Salesforce+Agentforce+Certified;Shipping+multi-agent+AI+pipelines+with+LangGraph+%26+RAG;Building+production+web+apps+on+AWS+%26+Docker;Organizer+%40+ISTE+VITB+%26+AIverse+Club+%7C+399+LeetCode" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -36,7 +36,7 @@
 I build production systems end-to-end across **Agentic AI / RAG**, **Full-Stack Web**, **Data Engineering**, and **AWS + Docker** deployment — with hands-on industry experience shipping LLM automation workflows and leading campus engineering communities.
 
 - **Currently shipping:** Event infrastructure for **ABHINAVA 2K26** (Quiz + Hackathon, Dec 2026) — live auction arena & QR attendance portal
-- **Leadership:** Secretary at [**ISTE Student Chapter, VITB**](https://iste.vishnu.edu.in/) & **AIverse Club** · Student Ambassador (Unstop, E-Cell IIT Bombay, BeingZero)
+- **Leadership:** Organizer at [**ISTE Student Chapter, VITB**](https://iste.vishnu.edu.in/) & **AIverse Club** · Student Ambassador (Unstop, E-Cell IIT Bombay, BeingZero)
 - **Practicing:** Data Structures & Algorithms — **399** solved on LeetCode ([`venkatamarasiva`](https://leetcode.com/u/venkatamarasiva/))
 - **Writing:** Technical notes on SQL & engineering on [Medium](https://medium.com/@sivagnaneswar48)
 
@@ -96,8 +96,8 @@ I build production systems end-to-end across **Agentic AI / RAG**, **Full-Stack 
       </ul>
       <b>Leadership</b>
       <ul>
-        <li><b>Secretary, ISTE Student Chapter (VITB)</b> — 3+ AI workshops & 4+ hackathons</li>
-        <li><b>Secretary, AIverse Club</b> — AI/ML & GenAI initiatives</li>
+        <li><b>Organizer, ISTE Student Chapter (VITB)</b> — 3+ AI workshops & 4+ hackathons</li>
+        <li><b>Organizer, AIverse Club</b> — AI/ML & GenAI initiatives</li>
         <li><b>Student Ambassador</b> — Unstop, E-Cell IIT Bombay, BeingZero</li>
       </ul>
     </td>
