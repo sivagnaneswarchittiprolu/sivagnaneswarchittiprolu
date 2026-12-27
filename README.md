@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=200&section=header&text=Siva%20Gnaneswar&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Cloud%20%26%20Data%20Engineering&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Siva Gnaneswar banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=210&section=header&text=Chittiprolu%20Venkata%20Amara%20Siva%20Gnaneswar&fontSize=30&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Cloud%20and%20Data%20Engineering&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Chittiprolu Venkata Amara Siva Gnaneswar banner"/>
 
 <!-- Typing Subtitle -->
 <a href="https://github.com/sivagnaneswarchittiprolu">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Amazon+ML+Summer+School+'25+%7C+Salesforce+Agentforce+Certified;Shipping+multi-agent+AI+pipelines+with+LangGraph+%26+RAG;Building+production+web+apps+on+AWS+%26+Docker;Organizer+%40+ISTE+VITB+%26+AIverse+Club+%7C+399+LeetCode" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Amazon+ML+Summer+School+'25+%7C+Salesforce+Agentforce+Certified;Shipping+multi-agent+AI+pipelines+with+LangGraph+%2B+RAG;Building+production+web+apps+on+AWS+%2B+Docker;Organizer+%40+ISTE+VITB+%2B+AIverse+Club+%7C+399+LeetCode" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -31,7 +31,7 @@
 
 ### About Me
 
-**Chittiprolu V A Siva Gnaneswar** — B.Tech **Computer Science (AI & Data Science)** at **Vishnu Institute of Technology (VITB)** (`2023–2027`, CGPA **8.82/10.00**), Bhimavaram.
+**Chittiprolu Venkata Amara Siva Gnaneswar** — B.Tech **Computer Science (AI & Data Science)** at **Vishnu Institute of Technology (VITB)** (`2023–2027`, CGPA **8.82/10.00**), Bhimavaram.
 
 I build production systems end-to-end across **Agentic AI / RAG**, **Full-Stack Web**, **Data Engineering**, and **AWS + Docker** deployment — with hands-on industry experience shipping LLM automation workflows and leading campus engineering communities.
 
