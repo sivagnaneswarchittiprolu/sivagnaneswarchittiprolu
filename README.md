@@ -109,10 +109,15 @@ I build production systems end-to-end across **Agentic AI / RAG**, **Full-Stack 
         <li><b>HackerRank SQL (Intermediate)</b></li>
         <li><b>NPTEL:</b> Advanced R Programming <i>(Elite)</i></li>
         <li><b>NPTEL:</b> Social Networks <i>(Elite)</i></li>
+        <li><b>Goethe-Institut:</b> German A1 Certificate</li>
       </ul>
       <b>Education</b>
       <ul>
         <li><b>Vishnu Institute of Technology</b> (2023–2027)<br/>B.Tech CS (AI & Data Science) · CGPA <b>8.82/10.00</b><br/><sub>Coursework: DSA, ML, DBMS, Artificial Intelligence, OOP, OS</sub></li>
+      </ul>
+      <b>Spoken Languages</b>
+      <ul>
+        <li>Telugu · English · German <i>(A1, Goethe-Institut)</i></li>
       </ul>
     </td>
   </tr>
