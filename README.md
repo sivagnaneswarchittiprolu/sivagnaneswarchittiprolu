@@ -39,7 +39,7 @@
 I build production systems end-to-end across **Agentic AI / RAG**, **Full-Stack Web**, **Data Engineering**, and **AWS + Docker** deployment — with hands-on industry experience shipping LLM automation workflows and leading campus engineering communities.
 
 - **Currently shipping:** Event infrastructure for **ABHINAVA 2K26** (Quiz + Hackathon, Dec 2026) — live auction arena & QR attendance portal
-- **Leadership:** Organizer at [**ISTE Student Chapter, VITB**](https://iste.vishnu.edu.in/) & **AIverse Club** · Student Ambassador (Unstop, E-Cell IIT Bombay, BeingZero)
+- **Leadership:** Organizer at [**ISTE Student Chapter, VITB**](https://iste.vishnu.edu.in/) & [**AIverse Club**](https://aiverse-vishnu.vercel.app/) · Student Ambassador (Unstop, E-Cell IIT Bombay, BeingZero)
 - **Practicing:** Data Structures & Algorithms — **399** solved on LeetCode ([`venkatamarasiva`](https://leetcode.com/u/venkatamarasiva/))
 - **Writing:** Technical notes on SQL & engineering on [Medium](https://medium.com/@sivagnaneswar48)
 
